@@ -1,1 +1,3 @@
 # machine-learning
+## NAME:NIMRA IFTIKHAR
+## ROLL NUMBER:24F-AI-111
